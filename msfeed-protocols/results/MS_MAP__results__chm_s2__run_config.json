@@ -1,0 +1,22 @@
+{
+  "config_name": "chm_s2",
+  "cfg": {
+    "chm": 1,
+    "dtm": 0,
+    "rgb": 0,
+    "ir": 0,
+    "sen": 1,
+    "aux": 1,
+    "chmstats": 1
+  },
+  "aux_dim": 12,
+  "fusion_in": 896,
+  "loss": "huber",
+  "epochs": 80,
+  "batch": 32,
+  "lr": 0.0001,
+  "seed": 42,
+  "n_cal": 22581,
+  "n_val": 2510,
+  "n_test": 3922
+}
